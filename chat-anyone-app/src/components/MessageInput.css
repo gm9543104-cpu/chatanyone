@@ -1,0 +1,39 @@
+.message-input-component {
+  display: flex;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px;
+  gap: 10px;
+}
+
+.message-input-component input {
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e0e0e0;
+  font-size: 16px;
+  padding: 0 10px;
+}
+
+.message-input-component input::placeholder {
+  color: rgba(224, 224, 224, 0.5);
+}
+
+.message-input-component button {
+  background: #00ffdd;
+  border: none;
+  color: #0d0d0d;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.message-input-component button:hover {
+  box-shadow: 0 0 15px #00ffdd;
+}

@@ -1,0 +1,31 @@
+.chat-window-component {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 70%;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+.message p {
+  margin: 0;
+}
+
+.message.user {
+  background-color: #00ffdd;
+  color: #0d0d0d;
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+}
+
+.message.ai {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #e0e0e0;
+  align-self: flex-start;
+  border-bottom-left-radius: 5px;
+}
